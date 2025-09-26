@@ -1,0 +1,18 @@
+[project]
+name = "lightbox"
+version = "0.1.0"
+description = "Minimal mechanistic interp framework"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.1,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
